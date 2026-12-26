@@ -1,0 +1,19 @@
+[build-system]
+requires = ["setuptools>=68"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "contextcrunch"
+version = "0.1.0"
+description = "Protocol-safe transcript pruning: keep system messages, the user's task, recent turns and every assistant tool call with its results."
+readme = "README.md"
+requires-python = ">=3.10"
+license = { text = "MIT" }
+dependencies = []
+
+[project.scripts]
+contextcrunch = "contextcrunch.cli:main"
+
+[tool.setuptools.packages.find]
+include = ["contextcrunch*"]
+
